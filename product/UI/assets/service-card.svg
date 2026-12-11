@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" fill="none">
+  <defs>
+    <linearGradient id="svcBg" x1="0" y1="0" x2="800" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#003E34"/>
+      <stop offset="100%" stop-color="#1E564A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#svcBg)"/>
+  <circle cx="680" cy="70" r="140" fill="#9AD2C2" opacity="0.1"/>
+  <circle cx="120" cy="310" r="110" fill="#FE997A" opacity="0.12"/>
+  <!-- Medical clipboard / report -->
+  <rect x="96" y="54" width="240" height="252" rx="20" fill="#FFFFFF"/>
+  <rect x="164" y="40" width="104" height="28" rx="14" fill="#9AD2C2"/>
+  <circle cx="144" cy="116" r="18" fill="#DCFCE7"/>
+  <path d="M137 116l5 5 10-10" stroke="#166534" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="108" width="124" height="12" rx="6" fill="#003E34"/>
+  <rect x="130" y="160" width="170" height="10" rx="5" fill="#DBE5E0"/>
+  <rect x="130" y="186" width="142" height="10" rx="5" fill="#DBE5E0"/>
+  <rect x="130" y="212" width="156" height="10" rx="5" fill="#DBE5E0"/>
+  <!-- Heartbeat ECG card -->
+  <rect x="384" y="88" width="320" height="184" rx="20" fill="#FFFFFF" fill-opacity="0.12" stroke="#9AD2C2" stroke-opacity="0.4" stroke-width="2"/>
+  <path d="M416 184h54l20-48 28 88 24-56 18 16h112" stroke="#9AD2C2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="416" y="114" width="120" height="12" rx="6" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="416" y="232" width="180" height="10" rx="5" fill="#9AD2C2" opacity="0.7"/>
+</svg>

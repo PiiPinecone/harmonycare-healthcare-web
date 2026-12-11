@@ -1,0 +1,884 @@
+﻿<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harmony Care — Cổng Khách hàng</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C86D51',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#003E34',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E564A',
+        'light-on-primary-container': '#92C9BA',
+        'light-secondary': '#97472E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE997A',
+        'light-on-secondary-container': '#772F18',
+        'light-tertiary': '#57291F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#723F34',
+        'light-on-tertiary-container': '#F3AD9E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF7',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F8FAF7',
+        'light-surface-dim': '#D9DAD8',
+        'light-surface-bright': '#F8FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F2',
+        'light-surface-container': '#EDEEEC',
+        'light-surface-container-high': '#E7E9E6',
+        'light-surface-container-highest': '#E1E3E1',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DBE5E0',
+        'light-on-surface-variant': '#404946',
+        'light-outline': '#707975',
+        'light-outline-variant': '#BFC9C4',
+        'light-inverse-surface': '#2E3130',
+        'light-inverse-on-surface': '#F0F1EF',
+        'light-inverse-primary': '#9AD2C2',
+        'dark-primary': '#9AD2C2',
+        'dark-on-primary': '#00382E',
+        'dark-primary-container': '#1E564A',
+        'dark-on-primary-container': '#92C9BA',
+        'dark-secondary': '#FFB59F',
+        'dark-on-secondary': '#5B1A05',
+        'dark-secondary-container': '#793019',
+        'dark-on-secondary-container': '#FF9B7D',
+        'dark-tertiary': '#FCB5A6',
+        'dark-on-tertiary': '#50231A',
+        'dark-tertiary-container': '#723F34',
+        'dark-on-tertiary-container': '#F3AD9E',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111413',
+        'dark-on-background': '#E1E3E1',
+        'dark-surface': '#111413',
+        'dark-surface-dim': '#111413',
+        'dark-surface-bright': '#373A38',
+        'dark-surface-container-lowest': '#0C0F0E',
+        'dark-surface-container-low': '#191C1B',
+        'dark-surface-container': '#1D201F',
+        'dark-surface-container-high': '#282B29',
+        'dark-surface-container-highest': '#323534',
+        'dark-on-surface': '#E1E3E1',
+        'dark-surface-variant': '#404946',
+        'dark-on-surface-variant': '#BFC9C4',
+        'dark-outline': '#8A938F',
+        'dark-outline-variant': '#404946',
+        'dark-inverse-surface': '#E1E3E1',
+        'dark-inverse-on-surface': '#2E3130',
+        'dark-inverse-primary': '#31685B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Be Vietnam Pro"', 'sans-serif'],
+        'headline': ['"Be Vietnam Pro"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Patient Shell Header (verbatim parity with Trang chủ) -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
+      <div class="flex items-center gap-8">
+        <a href="/trang-tra-cuu.html" class="flex items-center gap-2.5 text-light-primary">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">medical_services</span>
+          </span>
+          <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Harmony Care</span>
+        </a>
+        <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-6">
+          <a href="/trang-tra-cuu.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change" data-design-text-token="label-lg">Tra cứu &amp; Dịch vụ</a>
+          <a href="/khach-hang-dat-lich.html" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-5" data-design-text-token="label-lg">Đặt lịch &amp; Hóa đơn</a>
+          <a href="/bac-si-tu-van.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change" data-design-text-token="label-lg">Cổng Bác sĩ</a>
+          <a href="/quan-tri-thong-ke.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change" data-design-text-token="label-lg">Quản trị</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <span class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+          <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">account_circle</span>
+          <span id="headerUserName" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Khách hàng</span>
+        </span>
+        <button type="button" onclick="logoutPortal()" class="px-3 py-1.5 rounded border border-light-outline-variant text-light-error hover:bg-light-error-container font-label text-label-md">Đăng xuất</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-8 flex flex-col gap-8">
+    <!-- Page Title & Tabs -->
+    <div class="flex flex-col gap-4">
+      <div class="flex flex-col gap-1">
+        <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Cổng Khách hàng</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Quản lý lịch hẹn khám bệnh, thanh toán hóa đơn, gửi đánh giá bác sĩ và cập nhật thông tin cá nhân.</p>
+      </div>
+
+      <!-- COMPONENT: tabs-horizontal -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="Chức năng khách hàng" class="flex flex-wrap items-center gap-6 border-b border-light-outline-variant">
+          <button role="tab" id="tab-booking" aria-selected="true" aria-controls="panel-booking" tabindex="0" onclick="switchCustomerTab(&#39;booking&#39;)" class="cust-tab pb-3 border-b-2 border-light-primary text-light-primary font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Đặt lịch khám</span>
+          </button>
+          <button role="tab" id="tab-billing" aria-selected="false" aria-controls="panel-billing" tabindex="-1" onclick="switchCustomerTab(&#39;billing&#39;)" class="cust-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Thanh toán &amp; Hóa đơn</span>
+          </button>
+          <button role="tab" id="tab-reviews" aria-selected="false" aria-controls="panel-reviews" tabindex="-1" onclick="switchCustomerTab(&#39;reviews&#39;)" class="cust-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Đánh giá bác sĩ</span>
+          </button>
+          <button role="tab" id="tab-profile" aria-selected="false" aria-controls="panel-profile" tabindex="-1" onclick="switchCustomerTab(&#39;profile&#39;)" class="cust-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Tài khoản cá nhân</span>
+          </button>
+        </div>
+
+        <!-- TAB 1: Đặt lịch khám -->
+        <div role="tabpanel" id="panel-booking" aria-labelledby="tab-booking" tabindex="0" class="cust-panel pt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Booking Form -->
+          <form onsubmit="submitBooking(event)" class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-5">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Đặt lịch hẹn với bác sĩ</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Chọn bác sĩ chuyên khoa</span>
+                <select id="bookingDoctor" onchange="loadDoctorSlots()" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value="">Đang tải bác sĩ...</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Hình thức khám</span>
+                <select id="bookingMode" onchange="loadDoctorSlots()" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value="in_person">Khám trực tiếp tại phòng khám</option>
+                  <option value="video">Tư vấn trực tuyến (Video)</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Chọn gói dịch vụ (tùy chọn)</span>
+              <select id="bookingService" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="">Không chọn gói cụ thể (khám thường)</option>
+              </select>
+            </label>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Ngày khám</span>
+                <input id="bookingDate" type="date" value="2026-12-06" onchange="loadDoctorSlots()" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <div class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Khung giờ trống</span>
+                <div id="slotsContainer" class="grid grid-cols-3 gap-2">
+                  <button type="button" onclick="pickSlot(this, &#39;08:30&#39;, &#39;&#39;)" class="slot-btn py-2 rounded border border-light-primary bg-light-primary text-light-on-primary font-mono text-mono-md">08:30</button>
+                  <button type="button" onclick="pickSlot(this, &#39;10:00&#39;, &#39;&#39;)" class="slot-btn py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md hover:border-light-primary">10:00</button>
+                  <button type="button" onclick="pickSlot(this, &#39;14:30&#39;, &#39;&#39;)" class="slot-btn py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md hover:border-light-primary">14:30</button>
+                </div>
+              </div>
+            </div>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Mô tả triệu chứng hiện tại</span>
+              <textarea id="bookingSymptoms" rows="3" required placeholder="Ví dụ: Đau tức ngực nhẹ khi leo cầu thang trong 3 ngày gần đây..." class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+            </label>
+
+            <div id="bookingMsg" class="hidden px-4 py-3 rounded bg-success-container text-on-success-container font-body text-body-md"></div>
+
+            <div class="flex items-center justify-end gap-3 pt-2">
+              <button type="submit" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Xác nhận đặt lịch</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Upcoming Appointments List -->
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Lịch hẹn của tôi</h2>
+            <div id="appointmentsList" class="flex flex-col gap-3">
+              <div class="p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md text-light-on-surface-variant font-body text-body-md">Đang tải lịch hẹn...</div>
+            </div>
+
+            <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-3">
+              <h2 class="font-headline text-headline-sm text-light-on-surface">Kết quả khám &amp; Bệnh án</h2>
+              <div id="patientRecordsList" class="flex flex-col gap-3">
+                <div class="p-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md text-light-on-surface-variant font-body text-body-sm">Đang tải hồ sơ bệnh án...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: Thanh toán & Hóa đơn -->
+        <div role="tabpanel" id="panel-billing" aria-labelledby="tab-billing" tabindex="0" class="cust-panel hidden pt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Invoice History Table -->
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Lịch sử hóa đơn</h2>
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Mã hóa đơn</span></th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Dịch vụ</span></th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Số tiền</span></th>
+                    <th scope="col" class="px-4 py-3 font-label text-label-md text-light-on-surface-variant"><span data-design-text-token="label-md">Trạng thái</span></th>
+                  </tr>
+                </thead>
+                <tbody id="invoicesTableBody" class="divide-y divide-light-outline-variant">
+                  <tr><td colspan="4" class="px-4 py-6 text-center text-light-on-surface-variant font-body text-body-md">Đang tải hóa đơn...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Payment Checkout Panel -->
+          <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Thanh toán &amp; Chi tiết</h2>
+              <span id="invId" class="font-mono text-mono-md text-light-primary tabular-nums">HD-2026-0412</span>
+            </div>
+
+            <div class="bg-light-surface-container-low rounded p-4 flex flex-col gap-2">
+              <div class="flex justify-between font-body text-body-sm">
+                <span class="text-light-on-surface-variant">Khách hàng:</span>
+                <span id="invCustomer" class="text-light-on-surface font-medium">—</span>
+              </div>
+              <div class="flex justify-between font-body text-body-sm">
+                <span class="text-light-on-surface-variant">Email nhận hóa đơn:</span>
+                <span id="invEmail" class="text-light-on-surface font-medium">—</span>
+              </div>
+              <div class="flex justify-between font-body text-body-sm">
+                <span class="text-light-on-surface-variant">Dịch vụ:</span>
+                <span id="invService" class="text-light-on-surface font-medium">Chọn hóa đơn bên trái</span>
+              </div>
+              <div class="flex justify-between pt-2 border-t border-light-outline-variant font-title text-title-md">
+                <span class="text-light-on-surface">Tổng thanh toán:</span>
+                <span id="invAmount" class="font-mono text-light-primary tabular-nums">0đ</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-md text-light-on-surface">Phương thức thanh toán</span>
+              <div class="grid grid-cols-2 gap-2">
+                <label class="flex items-center gap-2 p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer">
+                  <input type="radio" name="payMethod" value="online" checked onchange="toggleCardFields()" class="text-light-primary focus:ring-light-primary">
+                  <span class="font-label text-label-md text-light-on-surface">Thẻ / Online</span>
+                </label>
+                <label class="flex items-center gap-2 p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer">
+                  <input type="radio" name="payMethod" value="cash" onchange="toggleCardFields()" class="text-light-primary focus:ring-light-primary">
+                  <span class="font-label text-label-md text-light-on-surface">Tiền mặt</span>
+                </label>
+              </div>
+            </div>
+
+            <div id="cardFields" class="grid grid-cols-2 gap-2">
+              <input id="cardNumber" type="text" placeholder="Số thẻ (tùy chọn, vd: 4242 4242 4242)" class="col-span-2 px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-md">
+              <input id="cardHolder" type="text" placeholder="Tên chủ thẻ" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-sm">
+              <input id="cardExpiry" type="text" placeholder="MM/YY" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-md">
+            </div>
+
+            <div id="payFeedback" class="hidden px-4 py-3 rounded bg-success-container text-on-success-container font-body text-body-sm"></div>
+
+            <button type="button" id="payConfirmBtn" onclick="confirmPayment()" class="w-full py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Thanh toán &amp; Xuất hóa đơn Gmail</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 3: Đánh giá bác sĩ -->
+        <div role="tabpanel" id="panel-reviews" aria-labelledby="tab-reviews" tabindex="0" class="cust-panel hidden pt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <form onsubmit="submitReview(event)" class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Gửi đánh giá bác sĩ</h2>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Chọn bác sĩ đã tư vấn</span>
+              <select id="revDoctor" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+                <option value="">Đang tải bác sĩ...</option>
+              </select>
+            </label>
+            <div class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Mức độ hài lòng</span>
+              <div class="flex items-center gap-1" id="starContainer">
+                <button type="button" onclick="setStars(1)" class="star-btn text-accent"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+                <button type="button" onclick="setStars(2)" class="star-btn text-accent"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+                <button type="button" onclick="setStars(3)" class="star-btn text-accent"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+                <button type="button" onclick="setStars(4)" class="star-btn text-accent"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+                <button type="button" onclick="setStars(5)" class="star-btn text-accent"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              </div>
+            </div>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Nhận xét chi tiết</span>
+              <textarea id="revText" rows="3" required placeholder="Chia sẻ trải nghiệm tư vấn của bạn..." class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md"></textarea>
+            </label>
+            <div id="revFeedback" class="hidden px-4 py-3 rounded bg-success-container text-on-success-container font-body text-body-sm"></div>
+            <button type="submit" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Gửi đánh giá công khai</span>
+            </button>
+          </form>
+
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Đánh giá đã hiển thị</h2>
+            <div id="reviewsList" class="flex flex-col gap-3">
+              <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-light-on-surface">BS. CKII Nguyễn Minh Tuấn</span>
+                  <span class="font-mono text-mono-md text-accent">5/5 ★</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant">Bác sĩ giải thích rất kỹ kết quả điện tâm đồ và hướng dẫn chế độ sinh hoạt dễ áp dụng.</p>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Bởi Trần Thị Lan Anh • 02/12/2026</span>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: Tài khoản cá nhân -->
+        <div role="tabpanel" id="panel-profile" aria-labelledby="tab-profile" tabindex="0" class="cust-panel hidden pt-6 max-w-2xl">
+          <form onsubmit="saveProfile(event)" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-5">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Cập nhật thông tin cá nhân</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Họ và tên</span>
+                <input id="profFullName" type="text" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Số điện thoại</span>
+                <input id="profPhone" type="tel" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Giới tính</span>
+                <select id="profGender" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+                  <option value="Nữ">Nữ</option>
+                  <option value="Nam">Nam</option>
+                  <option value="Khác">Khác</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Ngày sinh</span>
+                <input id="profDob" type="date" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md">
+              </label>
+              <label class="flex flex-col gap-1.5 sm:col-span-2">
+                <span class="font-label text-label-md text-light-on-surface">Email</span>
+                <input id="profEmail" type="email" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+              </label>
+              <label class="flex flex-col gap-1.5 sm:col-span-2">
+                <span class="font-label text-label-md text-light-on-surface">Địa chỉ liên hệ</span>
+                <input id="profAddress" type="text" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md">
+              </label>
+            </div>
+            <div id="profileMsg" class="hidden px-4 py-3 rounded bg-success-container text-on-success-container font-body text-body-sm"></div>
+            <div class="flex justify-end">
+              <button type="submit" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Lưu thay đổi</span>
+              </button>
+            </div>
+          </form>
+
+          <form onsubmit="changeMyPassword(event)" class="mt-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <h3 class="font-headline text-headline-sm text-light-on-surface">Đổi mật khẩu</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <input id="pwdCurrent" type="password" required placeholder="Mật khẩu hiện tại" class="px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+              <input id="pwdNew" type="password" required minlength="6" placeholder="Mật khẩu mới (>= 6 ký tự)" class="px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md">
+            </div>
+            <div id="pwdMsg" class="hidden px-4 py-3 rounded bg-success-container text-on-success-container font-body text-body-sm"></div>
+            <div class="flex justify-end">
+              <button type="submit" class="px-5 py-2 rounded border border-light-primary text-light-primary font-label text-label-lg hover:bg-light-surface-variant">Đổi mật khẩu</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Patient Shell Footer -->
+  <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant py-6">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 Harmony Care. Nền tảng chăm sóc sức khỏe &amp; tư vấn y tế trực tuyến.</p>
+      <div class="flex items-center gap-6">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Hotline: 1900 6868</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">hotro@harmonycare.vn</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/app-client.js"></script>
+  <script>
+    let currentUser = null;
+    let selectedSlot = '08:30';
+    let selectedScheduleId = '';
+    let currentStars = 5;
+    let invoicesList = [];
+    let activeInvoiceId = '';
+
+    function logoutPortal() {
+      HC.clearSession();
+      window.location.href = '/trang-tra-cuu.html';
+    }
+
+    function showBoxMessage(id, text, isError) {
+      const el = document.getElementById(id);
+      el.textContent = text;
+      el.className = isError
+        ? 'px-4 py-3 rounded bg-light-error-container text-light-on-error-container font-body text-body-sm'
+        : 'px-4 py-3 rounded bg-success-container text-on-success-container font-body text-body-sm';
+      el.classList.remove('hidden');
+    }
+
+    function switchCustomerTab(tab) {
+      document.querySelectorAll('.cust-tab').forEach(btn => {
+        const isTarget = btn.id === `tab-${tab}`;
+        btn.setAttribute('aria-selected', isTarget ? 'true' : 'false');
+        btn.tabIndex = isTarget ? 0 : -1;
+        btn.className = isTarget
+          ? 'cust-tab pb-3 border-b-2 border-light-primary text-light-primary font-label text-label-lg transition-colors duration-state-change'
+          : 'cust-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change';
+      });
+      document.querySelectorAll('.cust-panel').forEach(panel => {
+        panel.classList.toggle('hidden', panel.id !== `panel-${tab}`);
+      });
+    }
+
+    function pickSlot(btn, time, schedId) {
+      selectedSlot = time;
+      selectedScheduleId = schedId || '';
+      document.querySelectorAll('.slot-btn').forEach(b => {
+        b.className = 'slot-btn py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md hover:border-light-primary';
+      });
+      btn.className = 'slot-btn py-2 rounded border border-light-primary bg-light-primary text-light-on-primary font-mono text-mono-md';
+    }
+
+    async function loadDoctorsAndServices() {
+      const [docRes, svcRes] = await Promise.all([
+        HC.apiFetch('/api/public/doctors'),
+        HC.apiFetch('/api/public/services'),
+      ]);
+      const doctors = docRes.doctors || [];
+      const services = svcRes.services || [];
+
+      const docOptions = doctors.map(d => `<option value="${d._id}">${HC.escapeHtml(d.fullName)} — ${HC.escapeHtml(d.doctorProfile?.specialty || 'Đa khoa')}</option>`).join('');
+      document.getElementById('bookingDoctor').innerHTML = docOptions || '<option value="">Chưa có bác sĩ</option>';
+      document.getElementById('revDoctor').innerHTML = doctors.map(d => `<option value="${d._id}">${HC.escapeHtml(d.fullName)}</option>`).join('');
+
+      document.getElementById('bookingService').innerHTML =
+        '<option value="">Không chọn gói cụ thể (khám thường)</option>' +
+        services.map(s => `<option value="${s._id}">${HC.escapeHtml(s.name)} (${HC.formatVND(s.price)})</option>`).join('');
+
+      const params = new URLSearchParams(window.location.search);
+      const urlDoc = params.get('doctorId');
+      const urlSvc = params.get('serviceId') || sessionStorage.getItem('hc_selected_service_id');
+      if (urlDoc && doctors.some(d => d._id === urlDoc)) {
+        document.getElementById('bookingDoctor').value = urlDoc;
+      }
+      if (urlSvc && services.some(s => s._id === urlSvc)) {
+        document.getElementById('bookingService').value = urlSvc;
+      }
+      await loadDoctorSlots();
+    }
+
+    async function loadDoctorSlots() {
+      const doctorId = document.getElementById('bookingDoctor').value;
+      const date = document.getElementById('bookingDate').value;
+      const mode = document.getElementById('bookingMode').value;
+      const container = document.getElementById('slotsContainer');
+      if (!doctorId || !date) return;
+
+      try {
+        const data = await HC.apiFetch(`/api/public/doctors/${doctorId}/schedules?date=${encodeURIComponent(date)}&mode=${encodeURIComponent(mode)}`);
+        const schedules = data.schedules || [];
+        if (schedules.length > 0) {
+          container.innerHTML = schedules.map((s, idx) => `
+            <button type="button" onclick="pickSlot(this, '${HC.escapeHtml(s.timeSlot)}', '${s._id}')" class="slot-btn py-2 rounded border ${idx === 0 ? 'border-light-primary bg-light-primary text-light-on-primary' : 'border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary'} font-mono text-mono-md">${HC.escapeHtml(s.timeSlot)}</button>
+          `).join('');
+          selectedSlot = schedules[0].timeSlot;
+          selectedScheduleId = schedules[0]._id;
+        } else {
+          const defaults = ['08:30', '10:00', '14:30'];
+          container.innerHTML = defaults.map((t, idx) => `
+            <button type="button" onclick="pickSlot(this, '${t}', '')" class="slot-btn py-2 rounded border ${idx === 0 ? 'border-light-primary bg-light-primary text-light-on-primary' : 'border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary'} font-mono text-mono-md">${t}</button>
+          `).join('');
+          selectedSlot = defaults[0];
+          selectedScheduleId = '';
+        }
+      } catch (err) {
+        console.error('Slots load error:', err);
+      }
+    }
+
+    async function loadAppointments() {
+      const list = document.getElementById('appointmentsList');
+      try {
+        const data = await HC.apiFetch('/api/patient/appointments');
+        const appts = data.appointments || [];
+        if (appts.length === 0) {
+          list.innerHTML = '<div class="p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md text-light-on-surface-variant font-body text-body-md">Bạn chưa có lịch hẹn nào.</div>';
+          return;
+        }
+        const statusBadge = {
+          confirmed: 'bg-success-container text-on-success-container',
+          pending: 'bg-warning-container text-on-warning-container',
+          in_consultation: 'bg-light-surface-variant text-light-primary',
+          completed: 'bg-success-container text-on-success-container',
+          cancelled: 'bg-light-error-container text-light-on-error-container',
+        };
+        const statusText = {
+          confirmed: 'Đã xác nhận',
+          pending: 'Chờ xác nhận',
+          in_consultation: 'Đang tư vấn',
+          completed: 'Hoàn thành',
+          cancelled: 'Đã hủy',
+        };
+        list.innerHTML = appts.map(a => `
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full ${statusBadge[a.status] || 'bg-light-surface-variant'} font-label text-label-md">${statusText[a.status] || a.status}</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">${HC.formatDateVN(a.appointmentDate)} • ${HC.escapeHtml(a.timeSlot)}</span>
+            </div>
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface">${HC.escapeHtml(a.doctorId?.fullName || 'Bác sĩ')}</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">${HC.modeLabel(a.mode)} • ${HC.escapeHtml(a.doctorId?.doctorProfile?.specialty || '')}</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">${HC.escapeHtml(a.symptoms)}</p>
+            </div>
+            ${a.status !== 'cancelled' && a.status !== 'completed' ? `
+            <div class="pt-2 border-t border-light-outline-variant flex items-center justify-end gap-3">
+              <button type="button" onclick="rescheduleAppointment('${a._id}', '${HC.escapeHtml(a.timeSlot)}')" class="px-3 py-1.5 rounded text-light-primary hover:bg-light-surface-variant font-label text-label-md transition-colors duration-state-change">Đổi giờ khám</button>
+              <button type="button" onclick="cancelAppointment('${a._id}')" class="px-3 py-1.5 rounded text-light-error hover:bg-light-error-container font-label text-label-md transition-colors duration-state-change">Hủy lịch hẹn</button>
+            </div>` : ''}
+          </article>
+        `).join('');
+      } catch (err) {
+        list.innerHTML = `<div class="p-4 rounded bg-light-error-container text-light-on-error-container">${HC.escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    async function submitBooking(e) {
+      e.preventDefault();
+      try {
+        const res = await HC.apiFetch('/api/patient/appointments', {
+          method: 'POST',
+          body: JSON.stringify({
+            doctorId: document.getElementById('bookingDoctor').value,
+            serviceId: document.getElementById('bookingService').value || undefined,
+            scheduleId: selectedScheduleId || undefined,
+            appointmentDate: document.getElementById('bookingDate').value,
+            timeSlot: selectedSlot,
+            mode: document.getElementById('bookingMode').value,
+            symptoms: document.getElementById('bookingSymptoms').value.trim(),
+          }),
+        });
+        showBoxMessage('bookingMsg', res.message || 'Đặt lịch thành công!', false);
+        document.getElementById('bookingSymptoms').value = '';
+        sessionStorage.removeItem('hc_selected_service_id');
+        await Promise.all([loadAppointments(), loadInvoices(), loadDoctorSlots()]);
+      } catch (err) {
+        showBoxMessage('bookingMsg', err.message, true);
+      }
+    }
+
+    async function rescheduleAppointment(id, currentSlot) {
+      const nextSlot = prompt('Nhập khung giờ mới (ví dụ: 09:30, 14:00):', currentSlot || '09:30');
+      if (!nextSlot || !nextSlot.trim()) return;
+      try {
+        const res = await HC.apiFetch(`/api/patient/appointments/${id}`, {
+          method: 'PUT',
+          body: JSON.stringify({ timeSlot: nextSlot.trim() }),
+        });
+        showBoxMessage('bookingMsg', res.message || 'Cập nhật lịch hẹn thành công!', false);
+        await Promise.all([loadAppointments(), loadDoctorSlots()]);
+      } catch (err) {
+        showBoxMessage('bookingMsg', err.message, true);
+      }
+    }
+
+    async function loadPatientRecords() {
+      const list = document.getElementById('patientRecordsList');
+      try {
+        const data = await HC.apiFetch('/api/patient/medical-records');
+        const records = data.records || [];
+        if (records.length === 0) {
+          list.innerHTML = '<div class="p-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md text-light-on-surface-variant font-body text-body-sm">Chưa có kết quả khám nào.</div>';
+          return;
+        }
+        list.innerHTML = records.map(r => `
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-mono text-mono-md text-light-primary tabular-nums">${HC.escapeHtml(r.recordCode)}</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">${HC.formatDateVN(r.notifiedAt || r.createdAt)}</span>
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">${HC.escapeHtml(r.diagnosis)}</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">${HC.escapeHtml(r.clinicalNotes || '')}</p>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Bác sĩ: ${HC.escapeHtml(r.doctorId?.fullName || 'Bác sĩ')}</span>
+          </article>
+        `).join('');
+      } catch (err) {
+        list.innerHTML = `<div class="p-3 rounded bg-light-error-container text-light-on-error-container font-body text-body-sm">${HC.escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    async function cancelAppointment(id) {
+      try {
+        await HC.apiFetch(`/api/patient/appointments/${id}`, { method: 'DELETE' });
+        await Promise.all([loadAppointments(), loadDoctorSlots()]);
+      } catch (err) {
+        showBoxMessage('bookingMsg', err.message, true);
+      }
+    }
+
+    async function loadInvoices() {
+      const tbody = document.getElementById('invoicesTableBody');
+      try {
+        const data = await HC.apiFetch('/api/patient/invoices');
+        invoicesList = data.invoices || [];
+        if (invoicesList.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="4" class="px-4 py-6 text-center text-light-on-surface-variant">Chưa có hóa đơn nào.</td></tr>';
+          return;
+        }
+        tbody.innerHTML = invoicesList.map(inv => {
+          const svcName = inv.items?.[0]?.serviceName || 'Dịch vụ khám';
+          const badge = inv.status === 'paid'
+            ? '<span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md">Đã thanh toán</span>'
+            : '<span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-md">Chờ thanh toán</span>';
+          return `
+            <tr onclick="inspectInvoice('${inv._id}')" class="hover:bg-light-surface-container-low cursor-pointer">
+              <td class="px-4 py-3.5 font-mono text-mono-md text-light-on-surface tabular-nums">${HC.escapeHtml(inv.invoiceCode)}</td>
+              <td class="px-4 py-3.5 font-body text-body-md text-light-on-surface">${HC.escapeHtml(svcName)}</td>
+              <td class="px-4 py-3.5 font-mono text-mono-md text-light-primary tabular-nums">${HC.formatVND(inv.totalAmount)}</td>
+              <td class="px-4 py-3.5">${badge}</td>
+            </tr>
+          `;
+        }).join('');
+        const firstPending = invoicesList.find(i => i.status === 'pending') || invoicesList[0];
+        inspectInvoice(firstPending._id);
+      } catch (err) {
+        tbody.innerHTML = `<tr><td colspan="4" class="px-4 py-4 text-light-error">${HC.escapeHtml(err.message)}</td></tr>`;
+      }
+    }
+
+    function inspectInvoice(id) {
+      const inv = invoicesList.find(i => i._id === id);
+      if (!inv) return;
+      activeInvoiceId = inv._id;
+      document.getElementById('invId').textContent = inv.invoiceCode;
+      document.getElementById('invCustomer').textContent = currentUser?.username || currentUser?.fullName || '—';
+      document.getElementById('invEmail').textContent = currentUser?.email || '—';
+      document.getElementById('invService').textContent = inv.items?.map(i => i.serviceName).join(', ') || 'Dịch vụ khám';
+      document.getElementById('invAmount').textContent = HC.formatVND(inv.totalAmount);
+      document.getElementById('payFeedback').classList.add('hidden');
+      const btn = document.getElementById('payConfirmBtn');
+      btn.disabled = inv.status === 'paid';
+      btn.classList.toggle('opacity-50', inv.status === 'paid');
+    }
+
+    function toggleCardFields() {
+      const method = document.querySelector('input[name="payMethod"]:checked')?.value || 'online';
+      document.getElementById('cardFields').classList.toggle('hidden', method !== 'online');
+    }
+
+    async function confirmPayment() {
+      if (!activeInvoiceId) return;
+      const paymentMethod = document.querySelector('input[name="payMethod"]:checked')?.value || 'online';
+      try {
+        const res = await HC.apiFetch(`/api/patient/invoices/${activeInvoiceId}/pay`, {
+          method: 'POST',
+          body: JSON.stringify({
+            paymentMethod,
+            cardNumber: document.getElementById('cardNumber').value.trim(),
+            cardHolder: document.getElementById('cardHolder').value.trim(),
+            cardExpiry: document.getElementById('cardExpiry').value.trim(),
+          }),
+        });
+        showBoxMessage('payFeedback', res.message, false);
+        await loadInvoices();
+      } catch (err) {
+        showBoxMessage('payFeedback', err.message, true);
+      }
+    }
+
+    function setStars(n) {
+      currentStars = n;
+      document.querySelectorAll('.star-btn').forEach((btn, idx) => {
+        btn.className = idx < n ? 'star-btn text-accent' : 'star-btn text-light-outline-variant';
+      });
+    }
+
+    async function loadReviews() {
+      const list = document.getElementById('reviewsList');
+      try {
+        const data = await HC.apiFetch('/api/public/reviews');
+        const reviews = data.reviews || [];
+        if (reviews.length === 0) {
+          list.innerHTML = '<div class="p-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md text-light-on-surface-variant">Chưa có đánh giá nào.</div>';
+          return;
+        }
+        list.innerHTML = reviews.map(r => `
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-title text-title-md text-light-on-surface">${HC.escapeHtml(r.doctorId?.fullName || 'Bác sĩ')}</span>
+              <span class="font-mono text-mono-md text-accent">${r.rating}/5 ★</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">${HC.escapeHtml(r.comment)}</p>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Bởi ${HC.escapeHtml(r.patientId?.fullName || 'Khách hàng')} • ${HC.formatDateVN(r.createdAt)}</span>
+          </article>
+        `).join('');
+      } catch (err) {
+        list.innerHTML = `<div class="p-4 rounded bg-light-error-container text-light-on-error-container">${HC.escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    async function submitReview(e) {
+      e.preventDefault();
+      try {
+        const res = await HC.apiFetch('/api/patient/reviews', {
+          method: 'POST',
+          body: JSON.stringify({
+            doctorId: document.getElementById('revDoctor').value,
+            rating: currentStars,
+            comment: document.getElementById('revText').value.trim(),
+          }),
+        });
+        showBoxMessage('revFeedback', res.message, false);
+        document.getElementById('revText').value = '';
+        await loadReviews();
+      } catch (err) {
+        showBoxMessage('revFeedback', err.message, true);
+      }
+    }
+
+    function populateProfile(user) {
+      document.getElementById('profFullName').value = user.fullName || '';
+      document.getElementById('profPhone').value = user.phone || '';
+      document.getElementById('profEmail').value = user.email || '';
+      document.getElementById('profAddress').value = user.address || '';
+      document.getElementById('profGender').value = user.patientProfile?.gender || 'Khác';
+      document.getElementById('profDob').value = HC.formatDateInput(user.patientProfile?.dateOfBirth);
+    }
+
+    async function saveProfile(e) {
+      e.preventDefault();
+      try {
+        const res = await HC.apiFetch('/api/auth/me', {
+          method: 'PUT',
+          body: JSON.stringify({
+            fullName: document.getElementById('profFullName').value.trim(),
+            phone: document.getElementById('profPhone').value.trim(),
+            email: document.getElementById('profEmail').value.trim(),
+            address: document.getElementById('profAddress').value.trim(),
+            patientProfile: {
+              gender: document.getElementById('profGender').value,
+              dateOfBirth: document.getElementById('profDob').value || undefined,
+            },
+          }),
+        });
+        currentUser = res.user;
+        HC.setSession(HC.getToken(), res.user);
+        document.getElementById('headerUserName').textContent = res.user.fullName;
+        showBoxMessage('profileMsg', res.message, false);
+      } catch (err) {
+        showBoxMessage('profileMsg', err.message, true);
+      }
+    }
+
+    async function changeMyPassword(e) {
+      e.preventDefault();
+      try {
+        const res = await HC.apiFetch('/api/auth/change-password', {
+          method: 'PUT',
+          body: JSON.stringify({
+            currentPassword: document.getElementById('pwdCurrent').value,
+            newPassword: document.getElementById('pwdNew').value,
+          }),
+        });
+        document.getElementById('pwdCurrent').value = '';
+        document.getElementById('pwdNew').value = '';
+        showBoxMessage('pwdMsg', res.message, false);
+      } catch (err) {
+        showBoxMessage('pwdMsg', err.message, true);
+      }
+    }
+
+    HC.requirePortalRole('patient', async (user) => {
+      currentUser = user;
+      document.getElementById('headerUserName').textContent = user.fullName;
+      populateProfile(user);
+      await Promise.all([
+        loadDoctorsAndServices(),
+        loadAppointments(),
+        loadPatientRecords(),
+        loadInvoices(),
+        loadReviews(),
+      ]);
+    });
+  </script>
+
+
+</body></html>
